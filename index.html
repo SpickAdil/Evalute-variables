@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evalute variables</title>
+</head>
+<body>
+    <h3>Click the button and it will generate something:</h3>
+    <button type="button" onclick="numFunction()">Click me!</button>
+    <h4 id="result"></h4>
+
+    <script>
+        function numFunction() {
+            var a = 15
+            var b = 30
+            var w = eval("a + b") + "<br>";
+            var x = eval("b - a") + "<br>";
+            var y = eval("a * b") + "<br>";
+            var z = eval("b / a") + "<br>";
+            var jsres = w + x + y + z;
+
+            document.getElementById("result").innerHTML = jsres;
+        }
+    </script>
+</body>
+</html>
